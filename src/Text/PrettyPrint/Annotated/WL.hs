@@ -342,7 +342,6 @@ instance Semigroup (Doc a) where
   (<>) = Cat
 
 instance Monoid (Doc a) where
-  mappend = Cat
   mempty = Empty
   mconcat = hcat
 
