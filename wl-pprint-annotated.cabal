@@ -6,7 +6,7 @@
 
 name:          wl-pprint-annotated
 category:      Text
-version:       0.1.0.1
+version:       0.1.0.2
 synopsis:      Pretty printer with annotation support
 cabal-version: >= 1.10
 license:       BSD3
