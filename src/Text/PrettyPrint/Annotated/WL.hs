@@ -135,7 +135,7 @@ import Data.Bifunctor
 import Data.Functor.Identity
 import qualified Data.Text as T
 import qualified Data.Text.Lazy as TL
-import qualified Data.Text.Lazy.Builder as TL
+import qualified Data.Text.Lazy.Builder as TLB
 import Data.List.NonEmpty (NonEmpty)
 import Numeric.Natural (Natural)
 import Control.Applicative
@@ -1127,7 +1127,7 @@ display = flip displayS ""
 -- rendering function and outputs a 'Text'. Along the way, all annotations are
 -- discarded.
 displayT :: SimpleDoc a -> TL.Text
-displayT = TL.toLazyText . displayDecorated cm cm TL.fromString
+displayT = TLB.toLazyText . displayDecorated cm cm TLB.fromString
  where cm = const mempty
 
 -- | The type alias @SpanList@ is used by @displaySpan@
